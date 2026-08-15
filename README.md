@@ -5,7 +5,7 @@ I am dedicating myself fully to my studies (for the time being), while also maki
 
 ## 🔧 What I'm working on
 
-**[Auto XDP](https://github.com/Kookiejarz/auto-xdp)** — an eBPF/XDP stateful firewall for Linux that automatically syncs with what the host is actually listening on. Features tc egress conntrack, per-CPU rate limiting, hot reload with connection preservation, and malformed packet detection. Hit #1 on r/eBPF.
+**[Auto XDP](https://github.com/Kookiejarz/Auto_XDP)** — an eBPF/XDP stateful firewall for Linux that automatically syncs with what the host is actually listening on. Features tc egress conntrack, per-CPU rate limiting, hot reload with connection preservation, and malformed packet detection. Hit #1 on r/eBPF.
 
 ## 📦 Open source contributions
 
