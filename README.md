@@ -28,4 +28,4 @@ Feel free to reach me out anytime.
 
 ## Sponsors
 
-<!-- sponsors --><!-- sponsors -->
+<!-- sponsors --><a href="https://github.com/OakChaser"><img src="https:&#x2F;&#x2F;github.com&#x2F;OakChaser.png" width="60px" alt="User avatar: OakChaser" /></a><!-- sponsors -->
